@@ -1,3 +1,5 @@
+
+
 # Moe2_player
 高性能HTML5弹幕播放器 High performance HTML5 danmaku player
 
@@ -48,7 +50,6 @@ npm run build
 ```html
     <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" >
 ```
 然后用户就可以在safari或者安卓的chrome的菜单中选择添加到主屏幕了，添加之后主屏幕会有一个网站的图标（可以自定义），然后通过webapp的图标进入访问网站可以实现inline视频播放以及网页全屏
